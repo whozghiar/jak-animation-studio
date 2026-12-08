@@ -3,6 +3,7 @@ target/
 node_modules/
 dist/
 src-tauri/gen/
+animation_examples/
 *.log
 # models, videos and captures: the user's files (and maybe the game's data), never in the repository
 *.glb

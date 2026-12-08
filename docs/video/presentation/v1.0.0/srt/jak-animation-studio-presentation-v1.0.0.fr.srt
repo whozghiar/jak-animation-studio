@@ -1,0 +1,184 @@
+1
+00:00:00,500 --> 00:00:03,199
+Voici Jak Animation Studio.
+
+2
+00:00:03,549 --> 00:00:14,173
+Il permet de voir, créer et essayer les animations des personnages de Jak and Daxter, pour vos mods OpenGOAL.
+
+3
+00:00:15,373 --> 00:00:17,869
+Pourquoi pas un plugin Blender ?
+
+4
+00:00:18,219 --> 00:00:25,035
+Parce qu'il ne devrait pas falloir apprendre Blender pour animer un personnage.
+
+5
+00:00:25,385 --> 00:00:35,006
+Ici, une vidéo ou un fichier de capture de mouvement devient une animation, et un clic la montre en jeu.
+
+6
+00:00:36,206 --> 00:00:42,915
+Le studio fonctionne seul : téléchargez-le sur GitHub, et lancez-le.
+
+7
+00:00:44,115 --> 00:00:51,027
+Il est aussi intégré à mon OpenGOAL Launcher, à partir de la version 1.2.0.
+
+8
+00:00:51,377 --> 00:00:58,695
+Lancé depuis le launcher, il connaît déjà vos jeux et votre langue.
+
+9
+00:00:59,895 --> 00:01:06,007
+Petite précision : cette première version a surtout été éprouvée sur Jak 3.
+
+10
+00:01:06,357 --> 00:01:15,071
+Jak II et The Precursor Legacy l'ont été beaucoup moins : vous y croiserez sans doute plus de bugs.
+
+11
+00:01:15,421 --> 00:01:20,424
+Merci de les signaler sur GitHub, ou en commentaire.
+
+12
+00:01:24,024 --> 00:01:31,533
+À gauche : les personnages des trois jeux, sous leurs noms officiels.
+
+13
+00:01:31,883 --> 00:01:34,881
+Choisissez un jeu, puis un personnage.
+
+14
+00:01:36,081 --> 00:01:41,585
+Chaque personnage arrive avec ses animations du jeu.
+
+15
+00:01:45,977 --> 00:01:50,777
+Lisez-les, ralentissez-les, ou avancez pas à pas.
+
+16
+00:01:54,203 --> 00:02:02,619
+Apparence montre le personnage tel que le jeu l'affiche. Tenues, Dark Jak, Light Jak.
+
+17
+00:02:03,819 --> 00:02:11,233
+Nouvelle animation part d'une vidéo, d'un fichier de capture de mouvement, ou de zéro.
+
+18
+00:02:12,433 --> 00:02:17,734
+L'éditeur d'animation permet de corriger une pose, clé par clé.
+
+19
+00:02:19,417 --> 00:02:25,326
+Le studio vérifie que le jeu acceptera votre animation.
+
+20
+00:02:25,676 --> 00:02:31,180
+Puis il l'exporte pour votre mod, avec les lignes à ajouter.
+
+21
+00:02:32,380 --> 00:02:38,386
+Et Essayer en jeu la joue dans le vrai jeu, à côté de Jak.
+
+22
+00:02:38,736 --> 00:02:42,736
+Vos fichiers du jeu sont remis en place ensuite.
+
+23
+00:02:43,936 --> 00:02:51,349
+Perdu ? Le guide explique chaque bouton, et chaque bouton affiche une courte note.
+
+24
+00:02:52,549 --> 00:02:58,661
+La barre de titre fait passer le studio de l'anglais au français.
+
+25
+00:03:04,261 --> 00:03:11,578
+Passons à la pratique, avec trois fichiers de capture de mouvement faits sur un squelette humain.
+
+26
+00:03:12,778 --> 00:03:18,890
+D'abord, un citoyen fat de Haven City. Il reçoit le fichier Dancing.
+
+27
+00:03:19,240 --> 00:03:25,555
+Le studio associe les os humains aux articulations du personnage.
+
+28
+00:03:26,755 --> 00:03:30,552
+Un clic, et la voici en jeu.
+
+29
+00:03:33,755 --> 00:03:37,851
+Ensuite, un garde. Il reçoit un pas de breakdance.
+
+30
+00:03:48,341 --> 00:03:51,339
+Et Daxter descend d'un mur.
+
+31
+00:04:02,916 --> 00:04:11,737
+Bon à savoir : les captures faites sur un squelette humain marchent bien mieux sur les personnages humanoïdes de Jak.
+
+32
+00:04:12,087 --> 00:04:17,389
+Le corps de Daxter n'est pas humain : attendez-vous à plus de retouches.
+
+33
+00:04:20,589 --> 00:04:27,298
+Le studio fonctionne aussi avec des assistants IA, grâce à son serveur MCP.
+
+34
+00:04:27,648 --> 00:04:35,861
+Ici, on demande à Claude Code de faire saluer le garde, puis de le vérifier en jeu.
+
+35
+00:04:36,211 --> 00:04:42,825
+Il écrit les poses, le studio les joue, et le jeu confirme.
+
+36
+00:04:43,175 --> 00:04:49,788
+Ce qu'il crée est une création normale : vous pouvez toujours la retoucher à la main.
+
+37
+00:04:52,988 --> 00:04:58,396
+Maintenant, une animation faite à la main : le citoyen fat fait coucou.
+
+38
+00:04:58,746 --> 00:05:05,957
+Choisissez une articulation, tournez-la, et posez une clé. Avancez dans le temps, et posez-en une autre.
+
+39
+00:05:07,157 --> 00:05:11,754
+En jeu, elle se joue comme dans le studio.
+
+40
+00:05:16,157 --> 00:05:20,861
+Enfin, modifier une animation qui existe déjà.
+
+41
+00:05:21,211 --> 00:05:25,712
+Celle-ci est l'attente de Daxter, issue du jeu.
+
+42
+00:05:26,912 --> 00:05:31,317
+Levez son bras à chaque clé, sauvegardez, et essayez.
+
+43
+00:05:33,784 --> 00:05:41,699
+Le jeu montre la modification, pour ce test seulement : le jeu lui-même reste intact.
+
+44
+00:05:42,899 --> 00:05:44,894
+Merci d'avoir regardé !
+
+45
+00:05:45,244 --> 00:05:48,838
+Des questions ? Posez-les en commentaire.
+
+46
+00:05:49,188 --> 00:05:55,396
+Un bug ? Signalez-le dans les issues GitHub du projet.
+
